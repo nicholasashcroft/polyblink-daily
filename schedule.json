@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "launch": "2026-12-22",
+ "days": [
+  "snowman",
+  "cocoa",
+  "sled",
+  "tree",
+  "gift",
+  "penguin",
+  "house"
+ ],
+ "models": {
+  "snowman": "20053369c5b376df2f5c467a87837f60ca2bb195dabebb5f52876d28fc3657bc",
+  "cocoa": "d693aacf938b21f21d4ba93d9f3d16f279d4264e2d2e84c76a728474769afa99",
+  "sled": "15a3db48ae646df44b09b1e71ce07f22d516ef3993032111a52da159ca6c503b",
+  "tree": "566876567632259d9db5b322eeb31f51dcec8767a64084507185db405865bfc9",
+  "gift": "41b307b4a07d1abed765e1963c1a5b557f4bec0b6d1bd8e859629d11ea656247",
+  "penguin": "38ad1b6a753d514064dc2ae04ad5db2723a14d1ddb902fd638d3774a3f108a5b",
+  "house": "b1b70e890344707d59f1b89fa7876278831e92c04a61de815b0e2e9d7cd224c0"
+ }
+}
